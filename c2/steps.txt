@@ -1,0 +1,38 @@
+create a new item and fresstyle project
+
+
+manage jenkins
+click plugins 
+        where in available plugins search for slack notifications
+        if already check the same in installed 
+
+
+go  back to manage jenkins
+    system
+    scroll to last part where slack notifications will be present
+    workspace vvcegroup(compulsory)
+    add credential
+        in the kind section choose secret text
+                in a new browser search my.slack.com/services/new/jenkins-ci
+                    under post to channel select devops-demo
+                        then add jenkins ci integraation
+                            hover down to step 3 copy secret text
+        
+        enter the copied in the secret section
+        give any random name for id and decription
+        add
+        and make sure to select the credential using the drop down
+
+        then save 
+
+
+        then open the item and in build steps write java --version
+
+        then add post bui;d action select slack notifications
+            click all the checkboxes
+
+            save 
+        
+         and then build now
+
+         u see the integration done on ur slack!!

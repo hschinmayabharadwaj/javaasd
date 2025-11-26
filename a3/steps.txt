@@ -1,0 +1,9 @@
+After loggin in to jenkins
+
+new item
+freestyle
+configure below to build path 
+add github repo https://github.com/hschinmayabharadwaj/javaasd.git
+
+select the build execute  windows batch command
+build steps java --version
